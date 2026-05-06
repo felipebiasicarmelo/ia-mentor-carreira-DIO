@@ -1,0 +1,163 @@
+Plano de Carreira em Engenharia de Dados
+Olá! Recebi suas informações do entrevistador.
+
+Vejo que a carreira escolhida foi Engenharia de Dados e que há 12 horas por semana disponíveis para estudo.
+
+Este plano foi montado considerando que já existe alguma experiência prática, o objetivo é crescer na função atual e a preferência é por trabalhar com dados e código.
+
+🧩 VISÃO DO DIA A DIA
+Como é o trabalho de um(a) Engenharia de Dados:
+
+Construir e manter pipelines para coletar, transformar e disponibilizar dados com confiabilidade.
+
+Escrever SQL para consultas, agregações, modelagem e validação de dados em bancos e warehouses.
+​
+
+Automatizar processos com Python para ingestão, limpeza, integração e monitoramento de fluxos.
+​
+
+Trabalhar com times de produto, analytics e engenharia para entender necessidades e entregar dados prontos para uso.
+​
+
+Investigar falhas, melhorar performance e pensar em arquitetura escalável, especialmente em contextos de cloud e processamento distribuído.
+​
+
+🧠 MAPA DE SKILLS
+CORE SKILLS (essenciais)
+SQL avançado para transformação, joins, CTEs, window functions e qualidade de dados.
+​
+
+Python para ETL, automação, manipulação de dados e integração entre sistemas.
+
+Modelagem de dados e fundamentos de pipelines, ETL/ELT, orquestração e armazenamento.
+
+NICE-TO-HAVE (complementares)
+Cloud e arquitetura de dados, com foco em soluções escaláveis e flexíveis.
+​
+
+Fundamentos de streaming, observabilidade e integração com IA aplicada a dados.
+​
+
+FERRAMENTAS E TECNOLOGIAS
+Python e Pandas/PySpark.
+
+SQL e PostgreSQL ou outro banco analítico.
+​
+
+Git, Docker e uma plataforma cloud ou lakehouse no médio prazo.
+​
+
+📅 ROADMAP DE 90 DIAS
+ADAPTADO PARA: 12 horas/semana.
+​
+
+MÊS 1 - FUNDAMENTOS
+SEMANA 1-2
+Revisar SQL de forma prática: SELECT, JOIN, GROUP BY, CTE, window functions e casos de transformação.
+​
+
+Consolidar Python para dados: leitura de arquivos, limpeza, funções, tratamento de erro e scripts pequenos de ETL.
+​
+
+SEMANA 3-4
+Estudar modelagem de dados, diferenças entre OLTP e OLAP, particionamento e qualidade de dados.
+
+Subir um mini pipeline local com Python + SQL + Docker para importar CSV, tratar dados e salvar em banco.
+​
+
+MÊS 2 - PRÁTICA
+SEMANA 5-6
+Aprender conceitos de ETL/ELT, agendamento e observabilidade básica, mesmo que inicialmente com scripts simples e logs.
+
+Resolver 2 a 3 exercícios reais de dados: API + arquivo + banco, com foco em idempotência e validação.
+
+SEMANA 7-8
+Introduzir PySpark ou uma ferramenta distribuída para entender transformação em escala e lazy execution.
+
+Documentar decisões técnicas no GitHub com README claro, arquitetura, instruções de execução e trade-offs.
+​
+
+MÊS 3 - PORTFÓLIO E PREPARAÇÃO
+SEMANA 9-10
+Construir o projeto principal de portfólio com ingestão, transformação, carga e camada de análise.
+
+Criar testes básicos, métricas de qualidade e versionamento do pipeline.
+​
+
+SEMANA 11-12
+Refinar currículo e LinkedIn com foco em impacto técnico, stack e problemas resolvidos.
+
+Treinar respostas de entrevista sobre SQL, pipelines, decisões de arquitetura e experiência prática no estágio.
+​
+
+🚀 PROJETO DE PORTFÓLIO
+PROJETO: Pipeline de Dados de Indicadores Públicos
+O projeto ideal é criar um pipeline que consuma dados públicos de uma API ou arquivos abertos, faça validação e transformação com Python e SQL, carregue os dados em um banco e disponibilize consultas ou um dashboard simples para análise.
+
+ENTREGÁVEIS
+Repositório no GitHub com código organizado, README e instruções de execução.
+​
+
+Pipeline funcionando de ponta a ponta, com ingestão, transformação e carga em banco.
+​
+
+Consulta analítica ou dashboard mostrando métricas relevantes e qualidade dos dados.
+
+CRITÉRIOS DE ACEITAÇÃO
+O projeto executa localmente sem passos manuais confusos.
+​
+
+Há tratamento de erros, logs básicos e validações de consistência.
+
+O README explica arquitetura, escolhas técnicas e possíveis evoluções.
+​
+
+DICA
+Como já existe experiência prática e a meta é crescer tecnicamente, vale priorizar um projeto simples, mas muito bem acabado, em vez de um projeto grande e incompleto.
+
+💬 ROTEIRO DE ENTREVISTAS
+PERGUNTA 1: O que faz um engenheiro de dados no dia a dia?
+COMO RESPONDER:
+“Um engenheiro de dados constrói e mantém pipelines para coletar, transformar e disponibilizar dados com confiabilidade para outras áreas. Essa é uma área que une programação, dados e resolução de problemas, o que faz bastante sentido para um perfil técnico e analítico.”
+​
+
+PERGUNTA 2: Por que você quer crescer em Engenharia de Dados?
+COMO RESPONDER:
+“Engenharia de Dados combina dados, código e infraestrutura, que são temas muito alinhados com os interesses atuais. Além disso, é uma área em que melhorar processos, automatizar tarefas e construir soluções escaláveis gera impacto real no negócio.”
+
+PERGUNTA 3: Que skills suas já ajudam nessa trajetória?
+COMO RESPONDER:
+“A base analítica da engenharia e a experiência prática recente em desenvolvimento ajudam a estruturar problemas, pensar em processos e programar com disciplina. Isso acelera a evolução em temas como SQL, automação e pipelines.”
+​
+
+PERGUNTA 4: Como você garantiria a qualidade de um pipeline?
+COMO RESPONDER:
+“O caminho é validar schema, tipos, nulos, duplicidade e consistência entre origem e destino. Depois, entram logs, tratamento de erros, reprocessamento seguro e documentação clara para facilitar manutenção e evolução.”
+
+PERGUNTA 5: Como você estuda e evolui tecnicamente?
+COMO RESPONDER:
+“O método mais forte é aprender de forma prática, com constância e projetos aplicados. Com 12 horas por semana, o ideal é estudar fundamentos, transformar isso em projeto de portfólio e consolidar cada etapa com documentação e revisão.”
+​
+
+🎓 TRILHA DIO RECOMENDADA
+TRILHA: Bootcamp NTT DATA - Engenharia de Dados com Python
+Essa trilha faz sentido porque cobre Python, SQL, GitHub, Power BI, processamento de dados em escala, integração entre sistemas e fundamentos de arquitetura e cloud.
+​
+
+Ela também combina com o interesse atual por dados, infraestrutura e crescimento técnico, além de reforçar um portfólio com projetos práticos.
+​
+
+PRÓXIMOS PASSOS
+Acesse dio.me.
+​
+
+Busque por "Bootcamp NTT DATA - Engenharia de Dados com Python".
+​
+
+Inscreva-se gratuitamente ou verifique a disponibilidade atual da trilha na plataforma.
+​
+
+Siga o cronograma junto com este roadmap.
+
+✨ Seu plano está pronto!
+O fator mais importante daqui para frente é constância, não velocidade. O melhor ponto de partida é a Semana 1, avançando no próprio ritmo, mas com continuidade.
